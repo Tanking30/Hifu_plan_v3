@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+/dataset/
+/evaluation_results/
+/logs/
+/models/
+/output/
+/results/
+/results_bk/
+/results_bbk/
+/tracker/
+/AIPlanSave*.json*
+/cartpole_training_curves.png
+/docs/*.png
+/docs/*.xlsx

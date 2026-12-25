@@ -1,0 +1,9 @@
+gymnasium>=1.0
+matplotlib
+numpy
+opencv-python
+openpyxl
+pandas
+scipy
+torch>=2.0
+tqdm
